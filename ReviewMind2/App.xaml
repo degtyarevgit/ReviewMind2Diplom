@@ -1,0 +1,9 @@
+﻿<Application x:Class="ReviewMind2.App"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:local="clr-namespace:ReviewMind2">
+    <!-- 
+        StartupUri удалён! 
+        Окно создаётся программно в App.xaml.cs для корректной работы DI.
+    -->
+</Application>
